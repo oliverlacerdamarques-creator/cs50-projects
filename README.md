@@ -1,6 +1,7 @@
 # CS50x - Week 0: Scratch Project 🎮
 
 This is my first project for Harvard's CS50x! 
+https://scratch.mit.edu/projects/1292721472/
 
 ## 🕹️ How to Play
 * **Arrow Keys (Left/Right):** Move the character.
